@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sergio Martín Música</title>
+
+<!-- Fuentes y estilos -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  background: linear-gradient(120deg, #000428, #004e92);
+  overflow-x: hidden;
+}
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+header h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #ffcf33;
+  text-shadow: 2px 2px 10px #000;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #ffcf33;
+}
+
+/* Secciones */
+section {
+  min-height: 100vh;
+  padding: 120px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  animation: fadeIn 1s ease;
+}
+section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 0;
+}
+section > * {
+  position: relative;
+  z-index: 1;
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Fondos */
+#inicio {
+  background-image: url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1400&q=80');
+}
+#guia {
+  background-image: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1400&q=80');
+}
+#produccion {
+  background-image: url('https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?auto=format&fit=crop&w=1400&q=80');
+}
+#contacto {
+  background-image: url('https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=1400&q=80');
+}
+
+/* Títulos y textos */
+h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #ffcf33;
+  animation: moveTitle 2s infinite alternate;
+}
+@keyframes moveTitle {
+  0% {transform: translateY(0);}
+  100% {transform: translateY(-10px);}
+}
+h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  color: #ffcf33;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin-bottom: 15px;
+}
+
+/* Contacto */
+.contacto-info {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+.contacto-info a {
+  color: #ffcf33;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+/* Animaciones de texto */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: rgba(0,0,0,0.7);
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Sergio Martín Música</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#guia">Guía del Músico</a>
+    <a href="#produccion">Producción</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- INICIO -->
+<section id="inicio">
+  <h2 class="fade-up">Bienvenidos a Sergio Martín Música</h2>
+  <p class="fade-up">Un espacio creado para artistas, productores y soñadores del sonido. Aquí encontrarás inspiración, herramientas y conocimiento para llevar tu música al siguiente nivel.</p>
+</section>
+
+<!-- GUIA DEL MÚSICO -->
+<section id="guia">
+  <h2 class="fade-up">Guía del Músico</h2>
+  <p class="fade-up">Convertir tu pasión por la música en un estilo de vida es posible, pero requiere conocimiento, constancia y amor por el arte. Esta guía reúne los conceptos esenciales para que tanto principiantes como profesionales encuentren su camino musical con claridad.</p>
+
+  <h3 class="fade-up">1. Identidad Artística</h3>
+  <p class="fade-up">Tu identidad es lo que te diferencia. Define quién sos como artista: tu sonido, tu mensaje y lo que querés transmitir. La autenticidad conecta con las personas mucho más que la perfección técnica.</p>
+
+  <h3 class="fade-up">2. Técnica e Interpretación</h3>
+  <p class="fade-up">Dominar tu instrumento o tu voz es fundamental. Practicá con intención, explorá distintos géneros y estilos. La interpretación no se trata solo de tocar bien, sino de transmitir emociones reales a través del sonido.</p>
+
+  <h3 class="fade-up">3. Sonido y Equipamiento</h3>
+  <p class="fade-up">Conocer lo básico del sonido (frecuencias, micrófonos, acústica, mezcla) te permitirá entender cómo lograr el mejor resultado en cada presentación o grabación. Invertí en equipo de forma progresiva, aprendiendo a sacar el máximo provecho de lo que tenés.</p>
+
+  <h3 class="fade-up">4. Profesionalismo</h3>
+  <p class="fade-up">La disciplina es tan importante como el talento. Ser puntual, respetuoso y comprometido te abrirá más puertas que cualquier solo de guitarra. Recordá: la música también es un trabajo, y tu actitud define tu camino.</p>
+
+  <h3 class="fade-up">5. Networking y Comunidad</h3>
+  <p class="fade-up">Conectá con otros músicos, productores, espacios culturales y escuelas. Compartir conocimiento y experiencias crea redes que impulsan el crecimiento. Ningún artista crece solo.</p>
+
+  <h3 class="fade-up">6. Gestión y Estrategia</h3>
+  <p class="fade-up">Aprendé a organizar tus proyectos: desde redes sociales hasta la gestión de shows, ensayos y presupuestos. La autogestión te da independencia y control sobre tu carrera.</p>
+
+  <h3 class="fade-up">7. Estilo de Vida Musical</h3>
+  <p class="fade-up">Ser músico no termina cuando se apagan los micrófonos. Es una forma de mirar el mundo, de sentir y compartir. La música se vive todos los días: en tu rutina, tus decisiones y tus relaciones. Cuidá tu mente, tu cuerpo y tu pasión; son tus verdaderos instrumentos.</p>
+</section>
+
+<!-- PRODUCCIÓN -->
+<section id="produccion">
+  <h2 class="fade-up">Producción, Mezcla y Mastering</h2>
+  <p class="fade-up">La producción musical es el proceso de dar vida a una idea sonora. Implica planificar, grabar, moldear y perfeccionar cada detalle hasta lograr una obra completa y profesional. A continuación te mostramos las tres etapas clave:</p>
+
+  <h3 class="fade-up">1. Preproducción</h3>
+  <p class="fade-up">La preproducción es el punto de partida. Aquí se define la esencia del proyecto. Es donde se toman decisiones fundamentales:</p>
+  <ul class="fade-up">
+    <li>✅ Elección del estilo musical y concepto artístico.</li>
+    <li>✅ Definición de los instrumentos y arreglos.</li>
+    <li>✅ Elección de tonalidades y tempos.</li>
+    <li>✅ Ensayos y estructura final de la canción.</li>
+    <li>✅ Selección del estudio o entorno de grabación.</li>
+  </ul>
+  <p class="fade-up">En esta etapa, cuanto más claro tengas el objetivo, más fluido será el proceso de grabación. Es el momento para probar ideas y corregir antes de presionar “REC”.</p>
+
+  <h3 class="fade-up">2. Producción (Grabación y Dirección Musical)</h3>
+  <p class="fade-up">Durante la producción se capturan las interpretaciones y se construye el sonido definitivo. Algunos puntos esenciales:</p>
+  <ul class="fade-up">
+    <li>🎧 Preparación técnica: niveles de entrada, microfonía, acústica.</li>
+    <li>🎙️ Grabación con intención emocional y precisión técnica.</li>
+    <li>🎚️ Dirección del artista e interpretación coherente con el mensaje.</li>
+    <li>🎛️ Uso de herramientas digitales o analógicas según el estilo.</li>
+  </ul>
+  <p class="fade-up">El rol del productor aquí es guiar, decidir y mantener la visión artística, asegurando que cada toma sume al resultado final.</p>
+
+  <h3 class="fade-up">3. Postproducción: Mezcla y Mastering</h3>
+  <p class="fade-up"><strong>La mezcla</strong> consiste en equilibrar y dar coherencia a todos los elementos de la canción: volúmenes, paneos, efectos, ecualización y compresión. Es el momento donde la música “respira” y cobra profundidad.</p>
+  <p class="fade-up">Conceptos básicos y avanzados de mezcla:</p>
+  <ul class="fade-up">
+    <li>🎚️ Balance de niveles y dinámica (compresores, limitadores).</li>
+    <li>🎧 Ecualización: limpieza de frecuencias y realce del carácter.</li>
+    <li>🌌 Espacialidad: paneo, reverb y delay para crear profundidad.</li>
+    <li>🎨 Automatización: movimiento y energía en la mezcla.</li>
+    <li>🎛️ Referencias y monitoreo: escuchar en distintos sistemas.</li>
+  </ul>
+
+  <p class="fade-up"><strong>El mastering</strong> es el toque final. Su objetivo es lograr que la canción suene bien en cualquier dispositivo, equilibrada y competitiva en volumen, claridad y color.</p>
+  <ul class="fade-up">
+    <li>📏 Normalización de niveles (LUFS y RMS).</li>
+    <li>🎼 Corrección de balance tonal y dinámica general.</li>
+    <li>💿 Preparación para distribución digital y formatos (WAV, MP3, streaming).</li>
+  </ul>
+  <p class="fade-up">Un buen mastering no cambia la mezcla, sino que la perfecciona, realzando su intención y haciéndola sonar “lista para el mundo”.</p>
+
+  <h3 class="fade-up">4. Mentalidad del Productor</h3>
+  <p class="fade-up">Más allá de las herramientas, producir es un arte de decisiones. Escuchá, experimentá, confiá en tu criterio y formá tu propio sonido. Aprender teoría y técnica es clave, pero lo que realmente define a un productor es su visión y sensibilidad.</p>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2 class="fade-up">Contacto</h2>
+  <div class="contacto-info fade-up">
+    <p>¿Querés más información o sumarte a nuestros proyectos?</p>
+    <p>📞 <a href="https://wa.me/5492645760988" target="_blank">+54 9 264 576 0988</a></p>
+    <p>🎶 ¡Hablemos de música!</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Sergio Martín Música | Todos los derechos reservados
+</footer>
+
+<!-- JS para animaciones -->
+<script>
+const fadeElements = document.querySelectorAll('.fade-up');
+window.addEventListener('scroll', () => {
+  fadeElements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+    if (position < screen - 100) el.classList.add('visible');
+  });
+});
+</script>
+
+</body>
+</html>
+
+3514285600 muni de cordoba
+int 8150.
